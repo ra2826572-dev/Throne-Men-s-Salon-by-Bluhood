@@ -1,0 +1,6 @@
+{
+  "name": "Throne Men's Salon by Bluhood",
+  "description": "Luxury men's grooming, precision haircuts, bespoke beard styling, and restorative hair care in Faisalabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
